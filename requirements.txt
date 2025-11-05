@@ -1,0 +1,22 @@
+# Agno framework
+agno
+
+# LangChain + Groq provider (try installing both common variants)
+langchain
+langchain_groq
+groq
+
+# Core processing
+pandas
+openpyxl
+python-docx
+pdfplumber
+PyPDF2
+
+# PDF/reporting
+reportlab
+matplotlib
+tabulate
+
+# env
+python-dotenv
