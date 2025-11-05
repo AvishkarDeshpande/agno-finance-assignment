@@ -1,3 +1,18 @@
-.env
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 env/
+venv/
+*.env
 
+# OS
+.DS_Store
+Thumbs.db
+
+# Others
+*.pdf
+*.csv
+*.xlsx
+*.docx
